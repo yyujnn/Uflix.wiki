@@ -9,4 +9,4 @@
 - [Trouble Shooting](https://github.com/yyujnn/Uflix/wiki/Trouble-Shooting)
 - [Architecture](https://github.com/yyujnn/Uflix/wiki/Architecture)
 - [ViewModel 설계 흐름](https://github.com/yyujnn/Uflix/wiki/ViewModel-Design)
-
+- [CoreData 동기화 전략](https://github.com/yyujnn/Uflix/wiki/CoreData-Sync)
